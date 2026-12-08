@@ -1,5 +1,5 @@
 # Ideal-customer profile used by the scorer. Edit this file to retarget the agent.
-seller: Northkeel Labs, a small studio that builds production AI agents, MCP servers and GTM automation.
+seller: Northkeel Labs, an applied AI lab. We build everything from AI agents and automations to data pipelines, 3D and custom software, for businesses worldwide.
 services:
   - MCP servers and AI-agent integrations for B2B SaaS products (connect a SaaS API to Claude, ChatGPT or internal agents)
   - GTM engineering: custom Python outbound, lead enrichment and CRM automation pipelines for B2B SaaS
